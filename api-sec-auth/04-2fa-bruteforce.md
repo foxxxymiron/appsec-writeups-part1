@@ -43,10 +43,10 @@ The code `0767` was then immediately entered into the browser's 2FA prompt (asso
 ## Evidence
 
 ### 1. Correct 2FA Code Found by the Script
-![Terminal Output](screenshots/04-terminal-success.png)
+![Terminal Output](screenshots/07-terminal-success.png)
 
 ### 2. Lab Solved
-![Lab Solved](screenshots/04-lab-solved.png)
+![Lab Solved](screenshots/08-lab-solved.png)
 
 ## Mitigation
 To secure the 2FA implementation, the following measures should be implemented:

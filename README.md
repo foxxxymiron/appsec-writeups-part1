@@ -4,34 +4,36 @@
 
 This repository contains my practical writeups and solutions for web security labs, primarily from **PortSwigger Web Security Academy** and **Root-Me**.
 
-It is part of my self-paced AppSec learning roadmap. The goal of this repository is to document my progress, demonstrate hands-on skills in identifying and exploiting web vulnerabilities, and serve as a personal knowledge base. The roadmap directly corresponds to the **AppSec Training Course Plan**.
+It is part of my self-paced AppSec learning roadmap. The goal of this repository is to document my progress, demonstrate hands-on skills in identifying and exploiting web vulnerabilities, and serve as a personal knowledge base.
 
 ## 🎯 Roadmap Progress
 
-- [x] **Stage 1 & 2 (Lessons 1-4):** Python Basics & Web App Foundations - *Completed (see local Flask app)*
-- [x] **Stage 3 (Lesson 3):** Client-side part (HTML + CSS + JS) - *Completed in `appsec-messenger` repo*
-- [x] **Stage 4 (Lesson 4):** Flask Backend & Auth - *Completed in `appsec-messenger-flask` repo*
-- [x] **Stage 5 (Lesson 5):** SQLite Database & CRUD - *Completed*
-- [x] **Stage 6 (Lesson 6):** SQL Injection (In-band / UNION) - *Completed (see `sql-injection/` folder)*
-- [x] **Stage 7 (Lesson 7):** Blind SQL Injection (Time, Boolean, Error) - *Completed (see `blind-sql-injection/` folder)*
-- [x] **Stage 8 (Lesson 8):** Cross-Site Scripting (XSS) - Reflected & Stored - *Completed (see `xss/` folder)*
-- [x] **Stage 9 (Lesson 9):** DOM-based XSS - *Completed (see `dom-xss/` folder)*
-- [x] **Stage 10 (Lesson 10):** Cross-Site Request Forgery (CSRF) - *Completed (see `csrf/` folder)*
-- [x] **Stage 11 (Lesson 11):** Server-Side Request Forgery (SSRF) - *Completed (see `ssrf/` folder)*
-- [x] **Stage 12 (Lesson 12):** Business Logic Vulnerabilities - *Completed (see `blv/` folder)*
-- [x] **Stage 13 (Lesson 13):** Path Traversal - *Completed (see `dt/` folder)*
-- [x] **Stage 14 (Lesson 14):** File Inclusion (LFI) - *Completed (see `lfi/` folder)*
-- [x] **Stage 15 (Lesson 15):** Clickjacking (UI Redressing) - *Completed (see `clickjacking/` folder)*
-- [x] **Stage 16 (Lesson 16):** XML External Entity (XXE) - *Completed (see `xxe/` folder)*
-- [x] **Stage 17 (Lesson 17):** Race Condition - *Completed (see `rc/` folder)*
-- [x] **Stage 18 (Lesson 18):** Insecure Direct Object Reference (IDOR) - *Completed (see `idor/` folder)*
-- [x] **Stage 19 (Lesson 45/20):** Authentication & API Security (2FA Bypass) - *Completed (see `api-sec-auth/` folder)*
-- [ ] **Stage 20 (Lessons 19, 21-25):** Path Traversal variants, SQLmap, XSStrike, Git, Docker - *In progress*
+- [x] **Stage 1 & 2:** Python Basics & Web App Foundations - *Completed (see local Flask app)*
+- [x] **Stage 3:** Client-side part (HTML + CSS + JS) - *Completed in `appsec-messenger` repo*
+- [x] **Stage 4:** Flask Backend & Auth - *Completed in `appsec-messenger-flask` repo*
+- [x] **Stage 5:** SQLite Database & CRUD - *Completed*
+- [x] **Stage 6:** SQL Injection (In-band / UNION) - *Completed (see `sql-injection/` folder)*
+- [x] **Stage 7:** Blind SQL Injection (Time, Boolean, Error) - *Completed (see `blind-sql-injection/` folder)*
+- [x] **Stage 8:** Cross-Site Scripting (XSS) - Reflected & Stored - *Completed (see `xss/` folder)*
+- [x] **Stage 9:** DOM-based XSS - *Completed (see `dom-xss/` folder)*
+- [x] **Stage 10:** Cross-Site Request Forgery (CSRF) - *Completed (see `csrf/` folder)*
+- [x] **Stage 11:** Server-Side Request Forgery (SSRF) - *Completed (see `ssrf/` folder)*
+- [x] **Stage 12:** Business Logic Vulnerabilities - *Completed (see `blv/` folder)*
+- [x] **Stage 13:** Path Traversal - *Completed (see `dt/` folder)*
+- [x] **Stage 14:** File Inclusion (LFI) - *Completed (see `lfi/` folder)*
+- [x] **Stage 15:** Clickjacking (UI Redressing) - *Completed (see `clickjacking/` folder)*
+- [x] **Stage 16:** XML External Entity (XXE) - *Completed (see `xxe/` folder)*
+- [x] **Stage 17:** Race Condition - *Completed (see `rc/` folder)*
+- [x] **Stage 18:** Insecure Direct Object Reference (IDOR) - *Completed (see `idor/` folder)*
+- [x] **Stage 19:** Authentication & API Security (2FA Bypass) - *Completed (see `api-sec-auth/` folder)*
+- [x] **Stage 21:** SQLmap Automation (PortSwigger Labs) - *Completed (see `sqlmap-labs/` folder)*
+- [ ] **Stage 22:** XSStrike Automation - *In progress*
 
 ## 🛠 Skills Demonstrated
 
 - **SQL Injection (SQLi):** UNION-based attacks, Authentication Bypass, Data Exfiltration.
 - **Blind SQL Injection:** Time-based, Boolean-based, and Error-based inference. Automation via Python scripts.
+- **SQLmap Automation:** Automated discovery and exploitation of SQLi, including WAF bypass, error-based, and blind time-based techniques.
 - **Cross-Site Scripting (XSS):** Reflected, Stored, and DOM-based. Context breaking, HTML encoding bypass, jQuery sinks.
 - **Cross-Site Request Forgery (CSRF):** Bypassing missing defenses, method override tricks, session token flaws, and SameSite/Referer bypasses.
 - **Server-Side Request Forgery (SSRF):** Scanning internal networks, bypassing blacklists and whitelists, exploiting open redirects.
@@ -43,7 +45,7 @@ It is part of my self-paced AppSec learning roadmap. The goal of this repository
 - **Race Condition:** Exploiting TOCTOU flaws in coupon applications, login rate limits, single-endpoint overwrites, and multi-endpoint workflows.
 - **Insecure Direct Object Reference (IDOR):** Horizontal and vertical privilege escalation via client-controlled IDs, role cookies, redirect data leakage, password disclosure, and method-based access control bypasses.
 - **Authentication Bypass:** Brute-forcing 2FA codes by circumventing session reset mechanisms using custom Python scripts and parallel execution.
-- *More to come: File Upload, Secrets Management, CORS, JWT, SAST/DAST.*
+- *More to come: XSStrike, File Upload, Secrets Management, CORS, JWT, SAST/DAST.*
 
 ## 📂 Repository Structure
 
@@ -57,6 +59,12 @@ appsec-writeups/
 │   ├── scripts/              # Exploit automation scripts
 │   ├── 01-blind-time-retrieval.md
 │   └── ...
+├── sqlmap-labs/              # SQLmap automation writeups (PortSwigger)
+│   ├── screenshots/
+│   ├── 01-oracle-version.md
+│   ├── 02-postgresql-dump.md
+│   ├── 03-blind-time-sqli.md
+│   └── 04-listing-db-contents-oracle.md
 ├── xss/                      # Cross-Site Scripting writeups (Reflected / Stored)
 │   ├── screenshots/
 │   ├── 01-reflected-xss.md
@@ -184,6 +192,14 @@ For each lab, the writeup follows a standard structure:
 | 03 | Conditional errors (Error-based) | Practitioner | [View Writeup](blind-sql-injection/03-blind-error.md) |
 | 04 | Full Database Dump (Automation) | Custom | [View Writeup](blind-sql-injection/04-full-db-dump.md) |
 | 05 | Protection Methods Comparison | Theory | [View Writeup](blind-sql-injection/05-protection-methods.md) |
+
+### SQLmap Automation (PortSwigger)
+| # | Lab Name | Difficulty | Link |
+|---|---|---|---|
+| 01 | Querying database type and version on Oracle | Practitioner | [View Writeup](sqlmap-labs/01-oracle-version.md) |
+| 02 | Listing database contents on non-Oracle | Practitioner | [View Writeup](sqlmap-labs/02-postgresql-dump.md) |
+| 03 | Blind SQL injection with time delays | Practitioner | [View Writeup](sqlmap-labs/03-blind-time-sqli.md) |
+| 04 | Listing database contents on Oracle | Practitioner | [View Writeup](sqlmap-labs/04-listing-db-contents-oracle.md) |
 
 ### Cross-Site Scripting (XSS)
 | # | Lab Name | Difficulty | Link |
