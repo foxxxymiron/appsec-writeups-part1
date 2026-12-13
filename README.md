@@ -1,12 +1,19 @@
-# AppSec Writeups & Labs
+# AppSec Writeups & Labs — Part 1: Theory & Foundations
 
 [Russian Version](README.ru.md)
+
+> **Status: Completed (Part 1)**
+> This repository is Part 1 of my AppSec learning journey. It covers theoretical topics, foundational vulnerabilities, and hands-on labs (PortSwigger, Root-Me) completed during Stages 1–21 of my roadmap. 
+> 
+> **📌 Theory & Code Base:** The vulnerable application code and theoretical background for these labs are located in the **[appsec-messenger-flask](https://github.com/foxxxymiron/appsec-messenger-flask)** repository.
+>
+> *Part 2 (DAST, SCA, advanced tools) will be tracked in a separate repository.*
 
 This repository contains my practical writeups and solutions for web security labs, primarily from **PortSwigger Web Security Academy** and **Root-Me**.
 
 It is part of my self-paced AppSec learning roadmap. The goal of this repository is to document my progress, demonstrate hands-on skills in identifying and exploiting web vulnerabilities, and serve as a personal knowledge base.
 
-## 🎯 Roadmap Progress
+## 🎯 Roadmap Progress (Part 1)
 
 - [x] **Stage 1 & 2:** Python Basics & Web App Foundations - *Completed (see local Flask app)*
 - [x] **Stage 3:** Client-side part (HTML + CSS + JS) - *Completed in `appsec-messenger` repo*
@@ -26,8 +33,10 @@ It is part of my self-paced AppSec learning roadmap. The goal of this repository
 - [x] **Stage 17:** Race Condition - *Completed (see `rc/` folder)*
 - [x] **Stage 18:** Insecure Direct Object Reference (IDOR) - *Completed (see `idor/` folder)*
 - [x] **Stage 19:** Authentication & API Security (2FA Bypass) - *Completed (see `api-sec-auth/` folder)*
+- [x] **Stage 20:** API Security (BOLA/Rate Limiting) - *Completed (see `api-sec-auth/` folder)*
 - [x] **Stage 21:** SQLmap Automation (PortSwigger Labs) - *Completed (see `sqlmap-labs/` folder)*
-- [ ] **Stage 22:** XSStrike Automation - *In progress*
+
+*(Further stages — Docker, SAST, DAST, SCA — are tracked in the main `appsec-messenger-flask` repository).*
 
 ## 🛠 Skills Demonstrated
 
@@ -45,7 +54,7 @@ It is part of my self-paced AppSec learning roadmap. The goal of this repository
 - **Race Condition:** Exploiting TOCTOU flaws in coupon applications, login rate limits, single-endpoint overwrites, and multi-endpoint workflows.
 - **Insecure Direct Object Reference (IDOR):** Horizontal and vertical privilege escalation via client-controlled IDs, role cookies, redirect data leakage, password disclosure, and method-based access control bypasses.
 - **Authentication Bypass:** Brute-forcing 2FA codes by circumventing session reset mechanisms using custom Python scripts and parallel execution.
-- *More to come: XSStrike, File Upload, Secrets Management, CORS, JWT, SAST/DAST.*
+- **API Security:** Rate limiting bypass, BOLA (Broken Object Level Authorization).
 
 ## 📂 Repository Structure
 
@@ -158,7 +167,7 @@ appsec-writeups/
 │   ├── 01-username-enumeration.md
 │   ├── 02-2fa-simple-bypass.md
 │   ├── 03-bruteforce-ip-block.md
-│   └── 04-2fa-bruteforce.md
+│   ├── 04-2fa-bruteforce.md
 │   └── 04-2fa-bruteforce.ru.md
 └── README.md
 ```
@@ -302,6 +311,12 @@ For each lab, the writeup follows a standard structure:
 | 02 | 2FA simple bypass | Apprentice | [View Writeup](api-sec-auth/02-2fa-simple-bypass.md) |
 | 03 | Brute-forcing a stay-logged-in cookie | Practitioner | [View Writeup](api-sec-auth/03-bruteforce-ip-block.md) |
 | 04 | 2FA bypass using a brute-force attack | Expert | [View Writeup](api-sec-auth/04-2fa-bruteforce.md) |
+
+## 🚀 Future Plans (Part 2)
+
+As my roadmap pivots towards **DevSecOps** (SAST, DAST, SCA), the focus of my practice has shifted. While solving web vulnerability labs remains a priority, it is no longer possible to integrate them into my daily learning schedule in the same way.
+
+It has been a pleasure working on this repository, and I will continue solving labs and documenting them in **Part 2**. A link to the new repository will be added here once it is ready. The labs will continue until they are all completed.
 
 ---
 
